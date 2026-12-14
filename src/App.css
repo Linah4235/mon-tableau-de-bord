@@ -8,6 +8,6 @@ h1 { text-align: center; color: #4338ca; }
 .carte li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px solid #eee; }
 .carte li span { flex: 1; }
 .carte input:not([type="checkbox"]) { width: 100%; box-sizing: border-box; margin-bottom: 8px; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; }
-.carte button { background: #6366f1; color: white; border: none; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
-.carte button:hover { background: #4338ca; }
+.carte button { background: #63a1f1; color: white; border: none; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+.carte button:hover { background: #63a1f1; }
 .faite { text-decoration: line-through; color: #9ca3af; }
