@@ -1,0 +1,6 @@
+main { max-width: 900px; margin: 0 auto; padding: 16px; font-family: sans-serif; }
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.carte { border: 1px solid #ccc; border-radius: 8px; padding: 16px; }
+.carte ul { list-style: none; padding: 0; }
+.faite { text-decoration: line-through; color: gray; }
+.carte input:not([type="checkbox"]) { width: 100%; box-sizing: border-box; margin-bottom: 8px; padding: 6px; }
